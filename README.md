@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0832-flipping-an-image](https://github.com/vedansh25work-arch/leetcode-solutions/tree/master/0832-flipping-an-image) |
 | [0896-monotonic-array](https://github.com/vedansh25work-arch/leetcode-solutions/tree/master/0896-monotonic-array) |
 | [0905-sort-array-by-parity](https://github.com/vedansh25work-arch/leetcode-solutions/tree/master/0905-sort-array-by-parity) |
+| [0931-minimum-falling-path-sum](https://github.com/vedansh25work-arch/leetcode-solutions/tree/master/0931-minimum-falling-path-sum) |
 | [1019-next-greater-node-in-linked-list](https://github.com/vedansh25work-arch/leetcode-solutions/tree/master/1019-next-greater-node-in-linked-list) |
 | [1046-last-stone-weight](https://github.com/vedansh25work-arch/leetcode-solutions/tree/master/1046-last-stone-weight) |
 | [1207-unique-number-of-occurrences](https://github.com/vedansh25work-arch/leetcode-solutions/tree/master/1207-unique-number-of-occurrences) |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/vedansh25work-arch/leetcode-solutions/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/vedansh25work-arch/leetcode-solutions/tree/master/0064-minimum-path-sum) |
 | [0832-flipping-an-image](https://github.com/vedansh25work-arch/leetcode-solutions/tree/master/0832-flipping-an-image) |
+| [0931-minimum-falling-path-sum](https://github.com/vedansh25work-arch/leetcode-solutions/tree/master/0931-minimum-falling-path-sum) |
 | [1672-richest-customer-wealth](https://github.com/vedansh25work-arch/leetcode-solutions/tree/master/1672-richest-customer-wealth) |
 ## Linked List
 |  |
@@ -398,6 +400,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/vedansh25work-arch/leetcode-solutions/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/vedansh25work-arch/leetcode-solutions/tree/master/0213-house-robber-ii) |
 | [0392-is-subsequence](https://github.com/vedansh25work-arch/leetcode-solutions/tree/master/0392-is-subsequence) |
+| [0931-minimum-falling-path-sum](https://github.com/vedansh25work-arch/leetcode-solutions/tree/master/0931-minimum-falling-path-sum) |
 ## Memoization
 |  |
 | ------- |
